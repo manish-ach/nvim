@@ -1,5 +1,7 @@
 vim.opt.clipboard = "unnamedplus"
 
+vim.opt.fillchars = "eob: " -- removes ~ at the end of buffer
+
 -- show relative line number
 vim.opt.number = true
 vim.opt.relativenumber = false

@@ -34,7 +34,9 @@ require("lazy").setup({
 	-- colorscheme that will be used when installing plugins.
 	install = { colorscheme = { "habamax" } },
 	-- automatically check for plugin updates
-	checker = { enabled = true },
+	checker = { enabled = false },
 })
 
 require("config.keymaps")
+require("config.build_c")
+require("config.build_rs")
